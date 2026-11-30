@@ -9,7 +9,7 @@ Se realizó la preparación, documentación y análisis exploratorio de un conju
 ## Integrantes
 
 - Juan Carlos Santos Prado
-- Ana María del Pilar Anacleto Pinedo
+- María del Pilar Anacleto Pinedo
 - Lucy Emilia Torres Carrera
 
 ## Base de datos
