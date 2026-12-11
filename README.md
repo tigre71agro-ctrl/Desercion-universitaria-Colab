@@ -66,7 +66,7 @@ Fuente de datos original:
 
 https://doi.org/10.24432/C5MC89
 
-DOI de Zenodo del proyecto: pendiente de creación.
+DOI de Zenodo del proyecto: https://doi.org/10.5281/zenodo.25075750
 
 ## Licencias
 
